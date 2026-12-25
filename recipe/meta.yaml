@@ -10,7 +10,7 @@ source:
   url: https://github.com/lsst/rubin_sim/archive/refs/tags/v{{ version }}.tar.gz
   sha256: c55af3d40a6570e40924921dff3bb9ab4e698e3c3e8fa572bf05fd7aaa255ad7
 build:
-  number: 0
+  number: 1
 
 outputs:
   - name: rubin_sim
@@ -51,6 +51,7 @@ outputs:
         - healpy
         - h5py
         - matplotlib-base
+	- nested-pandas
         - numpy
         - numexpr
         - pandas
