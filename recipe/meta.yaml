@@ -51,7 +51,7 @@ outputs:
         - healpy
         - h5py
         - matplotlib-base
-	- nested-pandas
+        - nested-pandas
         - numpy
         - numexpr
         - pandas
