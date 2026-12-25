@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/lsst/rubin_sim/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: c55af3d40a6570e40924921dff3bb9ab4e698e3c3e8fa572bf05fd7aaa255ad7
+  sha256: 7d2b9adaf416852dd80f46f273e044d1798cbaaf4778e2b13fd421247abd7bea
 build:
   number: 1
 
