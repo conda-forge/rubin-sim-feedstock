@@ -1,6 +1,5 @@
 {% set name = "rubin-sim-all" %}
 {% set version = "2.8.0" %}
-{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
